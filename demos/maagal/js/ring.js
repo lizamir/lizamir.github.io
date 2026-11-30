@@ -99,7 +99,8 @@
       const h = stage.clientHeight;
       const narrow = w < 640;
       const item = Math.round(Math.max(52, Math.min(104, Math.min(w, h) * (narrow ? 0.15 : 0.12))));
-      const maxR = narrow ? w / 2 - item * 0.72 - 6 : w * 0.4;
+      // on wider screens leave room for the side arrows (about 70px each side)
+      const maxR = narrow ? w / 2 - item * 0.72 - 6 : Math.min(w * 0.4, w / 2 - item * 0.72 - 70);
       R = Math.round(Math.max(120, Math.min(maxR, h / 2 - item * 0.75 - 34)));
       const maxRY = h / 2 - item * 0.75 - (narrow ? 70 : 34);
       RY = Math.round(narrow ? Math.max(R, Math.min(R * 1.5, maxRY)) : R);
