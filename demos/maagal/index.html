@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>מעגל · סטודיו לאימונים</title>
+    <meta
+      name="description"
+      content="סטודיו מעגל: יוגה, פילאטיס מכשירים, ספינינג, אימון כוח, חיטוב ועוד. בוחרים אימון בטבעת וקובעים שיעור ניסיון בוואטסאפ."
+    />
+    <meta name="robots" content="noindex" />
+    <meta property="og:title" content="מעגל · סטודיו לאימונים" />
+    <meta property="og:description" content="כל עיגול הוא עולם אחר. בחרו את האימון שלכם." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gveret+Levin&family=Heebo:wght@300;400;500;600;700&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // Restore accessibility choices before paint, so there is no flash.
+      (function () {
+        var d = document.documentElement;
+        d.classList.add("js");
+        try {
+          var a = JSON.parse(localStorage.getItem("maagal-a11y") || "{}");
+          if (a.size) d.style.setProperty("--text-scale", a.size);
+          if (a.contrast) d.dataset.contrast = "high";
+          if (a.motion) d.dataset.motion = "off";
+          if (a.links) d.dataset.links = "on";
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">דלג לתוכן</a>
+
+    <header class="site-header" id="top">
+      <a class="logo" href="#top" aria-label="מעגל, לראש העמוד">
+        <span class="logo-mark" aria-hidden="true"><span></span></span>
+        <span class="logo-text">מעגל<small>סטודיו לאימונים</small></span>
+      </a>
+      <nav class="nav" aria-label="ראשי">
+        <a href="#workout">האימון</a>
+        <a href="#schedule">מערכת שעות</a>
+        <a href="#studio">הסטודיו</a>
+        <a href="#contact">צרו קשר</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" id="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="4.5" r="2" fill="currentColor" />
+            <path
+              d="M4 8.5c2.6.8 5.3 1.2 8 1.2s5.4-.4 8-1.2M12 9.7V15m0 0-3 6m3-6 3 6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="sr-only">תפריט נגישות</span>
+        </button>
+        <a class="btn btn-wa btn-sm" data-wa href="#" target="_blank" rel="noopener">
+          <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><use href="#wa" /></svg>
+          <span>שיעור ניסיון</span>
+        </a>
+      </div>
+
+      <div class="a11y-panel" id="a11y-panel" role="dialog" aria-label="הגדרות נגישות" hidden>
+        <p class="a11y-title">נגישות</p>
+        <div class="a11y-row">
+          <span>גודל טקסט</span>
+          <div class="a11y-size">
+            <button type="button" data-a11y="smaller" aria-label="הקטנת טקסט">א-</button>
+            <button type="button" data-a11y="bigger" aria-label="הגדלת טקסט">א+</button>
+          </div>
+        </div>
+        <label class="a11y-row"><span>ניגודיות גבוהה</span><input type="checkbox" data-a11y="contrast" /></label>
+        <label class="a11y-row"><span>עצירת אנימציות</span><input type="checkbox" data-a11y="motion" /></label>
+        <label class="a11y-row"><span>הדגשת קישורים</span><input type="checkbox" data-a11y="links" /></label>
+        <button type="button" class="a11y-reset" data-a11y="reset">איפוס</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Signature interaction: the turning ring of workouts -->
+      <section class="hero" aria-label="בחירת אימון">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="ring-stage">
+          <div class="ring" id="ring" role="listbox" aria-label="אימונים בסטודיו" aria-orientation="horizontal" tabindex="0"></div>
+
+          <div class="ring-center" aria-live="polite">
+            <p class="ring-count"><span id="ring-index">01</span> / <span id="ring-total">08</span></p>
+            <h1 class="ring-title" id="ring-title">יוגה</h1>
+            <p class="ring-quote" id="ring-quote">לנשום עמוק. להגיע רחוק.</p>
+            <a class="ring-more" href="#workout">
+              לפרטי האימון
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+                <path d="M12 5c.4 4.5.2 9.5 0 14m0 0c-2-1.6-3.6-3.4-5-5.3M12 19c1.8-1.7 3.4-3.5 4.8-5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <button class="ring-arrow ring-prev" type="button" id="ring-prev" aria-label="האימון הקודם">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M9 5.5c2.4 2 4.4 4.1 6 6.5-1.6 2.4-3.6 4.5-6 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+        <button class="ring-arrow ring-next" type="button" id="ring-next" aria-label="האימון הבא">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M15 5.5c-2.4 2-4.4 4.1-6 6.5 1.6 2.4 3.6 4.5 6 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+
+        <p class="hero-hint" aria-hidden="true">גררו את הטבעת או לחצו על עיגול</p>
+      </section>
+
+      <!-- The reel: a cinematic, video-like film of every class -->
+      <section class="reel-wrap section" id="reel" aria-labelledby="reel-title">
+        <div class="container">
+          <div class="section-head section-head-row">
+            <div>
+              <p class="kicker">In motion</p>
+              <h2 id="reel-title">כל האימונים, <span class="hand">בתנועה</span></h2>
+            </div>
+            <p>שמונה סגנונות, סטודיו אחד. צפו, עצרו כשבא לכם, ובחרו את מה שמדבר אליכם.</p>
+          </div>
+        </div>
+        <div class="reel" id="reel-film" role="region" aria-roledescription="סרטון תמונות" aria-label="סרטון האימונים">
+          <div class="reel-slides" id="reel-slides"></div>
+          <div class="reel-bars" id="reel-bars" role="group" aria-label="מעבר לאימון בסרטון"></div>
+          <div class="reel-ui">
+            <button class="reel-btn" type="button" id="reel-play" aria-pressed="false">
+              <svg class="i-pause" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
+              <svg class="i-play" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10-6.5z" fill="currentColor" /></svg>
+              <span class="sr-only" id="reel-play-label">עצירת הסרטון</span>
+            </button>
+            <a class="reel-cta" href="#workout" id="reel-cta">לפרטי האימון</a>
+          </div>
+          <p class="sr-only" aria-live="polite" id="reel-live"></p>
+        </div>
+      </section>
+
+      <!-- Details of the selected workout -->
+      <section class="workout section" id="workout" aria-labelledby="workout-title">
+        <div class="container">
+          <div class="section-head center">
+            <p class="kicker">The classes</p>
+            <h2 class="sr-only">האימונים בסטודיו</h2>
+          </div>
+          <div class="class-pills" id="class-pills" role="group" aria-label="בחירת אימון"></div>
+        </div>
+        <div class="container workout-inner">
+          <figure class="workout-photo">
+            <img id="workout-img" src="" alt="" width="720" height="900" loading="lazy" />
+          </figure>
+          <div class="workout-copy">
+            <p class="eyebrow" id="workout-en">Yoga</p>
+            <h2 class="workout-title" id="workout-title">יוגה</h2>
+            <p class="workout-quote" id="workout-quote"></p>
+            <p class="workout-desc" id="workout-desc"></p>
+            <dl class="workout-facts">
+              <div><dt>משך</dt><dd id="workout-duration"></dd></div>
+              <div><dt>עצימות</dt><dd><span class="intensity" id="workout-intensity"></span></dd></div>
+              <div><dt>מתאים ל</dt><dd id="workout-for"></dd></div>
+            </dl>
+            <div class="workout-actions">
+              <a class="btn btn-wa" id="workout-wa" data-wa href="#" target="_blank" rel="noopener">
+                <svg class="wa-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><use href="#wa" /></svg>
+                <span id="workout-wa-label">לשיעור ניסיון ביוגה</span>
+              </a>
+              <a class="btn btn-ghost" href="#schedule" id="workout-schedule-link">מתי יש שיעור?</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Weekly schedule, filtered by the selected workout -->
+      <section class="schedule section" id="schedule" aria-labelledby="schedule-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">Schedule</p>
+            <h2 id="schedule-title">מערכת <span class="hand">שעות</span></h2>
+            <p>בחרו אימון כדי לראות מתי הוא מתקיים. הבחירה בטבעת מסננת גם כאן.</p>
+          </div>
+          <div class="chips" id="schedule-filter" role="group" aria-label="סינון לפי אימון"></div>
+          <div class="week" id="week"></div>
+          <p class="demo-note">מערכת השעות לדוגמה בלבד.</p>
+        </div>
+      </section>
+
+      <!-- About the studio -->
+      <section class="studio section deep" id="studio" aria-labelledby="studio-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">Our space</p>
+            <h2 id="studio-title">סטודיו אחד, <span class="hand">שמונה</span> עולמות</h2>
+            <p>כל אימון כאן נבנה סביב אנשים ולא סביב מכשירים. בוחרים מה מתאים לכם השבוע, ומשנים כשמתחשק.</p>
+          </div>
+          <div class="spaces" id="spaces"></div>
+          <ul class="values" id="values"></ul>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq section" id="faq" aria-labelledby="faq-title">
+        <div class="container faq-inner">
+          <div class="section-head">
+            <p class="kicker">Good to know</p>
+            <h2 id="faq-title">שאלות <span class="hand">נפוצות</span></h2>
+          </div>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </section>
+
+      <!-- Contact: a short brief that opens WhatsApp with the message ready -->
+      <section class="contact section grid-paper" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-inner">
+          <div class="section-head">
+            <p class="kicker">Book a class</p>
+            <h2 id="contact-title">קובעים <span class="hand">שיעור ניסיון</span></h2>
+            <p>ממלאים שלוש שורות, וההודעה מוכנה לשליחה בוואטסאפ. אין טופס שנעלם באוויר.</p>
+          </div>
+          <form class="brief" id="brief" novalidate>
+            <label class="field">
+              <span>שם</span>
+              <input type="text" name="name" autocomplete="given-name" placeholder="איך קוראים לך?" />
+            </label>
+            <label class="field">
+              <span>איזה אימון?</span>
+              <select name="workout" id="brief-workout"></select>
+            </label>
+            <fieldset class="field">
+              <legend>מתי נוח?</legend>
+              <div class="chips chips-sm">
+                <label class="chip"><input type="radio" name="time" value="בוקר" checked /><span>בוקר</span></label>
+                <label class="chip"><input type="radio" name="time" value="צהריים" /><span>צהריים</span></label>
+                <label class="chip"><input type="radio" name="time" value="ערב" /><span>ערב</span></label>
+              </div>
+            </fieldset>
+            <div class="brief-preview">
+              <p class="brief-preview-label">ההודעה שתישלח</p>
+              <p id="brief-text"></p>
+            </div>
+            <div class="brief-actions">
+              <a class="btn btn-wa" id="brief-wa" href="#" target="_blank" rel="noopener">
+                <svg class="wa-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><use href="#wa" /></svg>
+                <span>שליחה בוואטסאפ</span>
+              </a>
+              <button class="btn btn-ghost" type="button" id="brief-copy">העתקת ההודעה</button>
+              <span class="copy-status" id="copy-status" role="status"></span>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p><strong>מעגל</strong> · סטודיו לאימונים</p>
+        <p class="demo-note">
+          אתר לדוגמה: הסטודיו, השיעורים ומערכת השעות בדויים. צילומים:
+          <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>. עיצוב ופיתוח: <a href="/">Liz Code &amp; Color</a>.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Back to the portfolio (only in the portfolio copy) -->
+    <nav aria-label="חזרה לפורטפוליו">
+      <a class="back-pill" href="/work/maagal-studio/">לפורטפוליו של ליז</a>
+    </nav>
+    <style>
+      .back-pill{position:fixed;inset-inline-start:14px;bottom:14px;z-index:90;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;background:rgba(47,36,30,.9);color:#fff;font-size:14px;font-weight:500;text-decoration:none;backdrop-filter:blur(8px)}
+      .back-pill:hover{background:#2e231d}
+      .back-pill:focus-visible{outline-color:#fff}
+      @media print{.back-pill{display:none}}
+    </style>
+    <!-- Shared WhatsApp glyph -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <symbol id="wa" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zM20.52 3.45A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.54 0 11.88-5.34 11.88-11.89 0-3.18-1.24-6.17-3.41-8.46z"
+        />
+      </symbol>
+    </svg>
+
+    <script src="js/data.js"></script>
+    <script src="js/a11y.js"></script>
+    <script src="js/ring.js"></script>
+    <script src="js/reel.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
