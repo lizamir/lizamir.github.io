@@ -9,4 +9,4 @@
 :HL["/_next/static/chunks/05_muijz0ugew.css","style"]
 :HL["/assets/bot-qr.svg","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"i5F2k69z0z_KtCpqXf729","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Iii76Lm16EyhkbCq5nYNK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
