@@ -133,9 +133,12 @@
     if (b) ring.select(W.findIndex((w) => w.id === b.dataset.id));
   });
 
-  // ── Studio photos
-  $("spaces").innerHTML = S.spaces
-    .map((p) => `<figure><img src="${S.unsplash(p.image, 1000)}" alt="${p.alt}" loading="lazy" decoding="async"></figure>`)
+  // ── Mood board: a Pinterest-style collage (CSS columns keep each photo's own height)
+  $("board").innerHTML = S.board
+    .map(
+      (p, i) =>
+        `<figure class="pin pin-${i % 3}"><img src="${S.unsplash(p.image, 700)}" alt="${p.alt}" loading="lazy" decoding="async"><figcaption>${p.caption}</figcaption></figure>`,
+    )
     .join("");
 
   // ── FAQ (native details/summary: keyboard and screen readers for free)
@@ -143,7 +146,7 @@
 
   // ── Studio values
   $("values").innerHTML = S.values
-    .map((v, i) => `<li><span class="num">${i + 1}</span><h3>${v.title}</h3><p>${v.text}</p></li>`)
+    .map((v, i) => `<li><span class="num">${String(i + 1).padStart(2, "0")}</span><h3>${v.title}</h3><p>${v.text}</p></li>`)
     .join("");
 
   // ── Contact brief → WhatsApp / copy
