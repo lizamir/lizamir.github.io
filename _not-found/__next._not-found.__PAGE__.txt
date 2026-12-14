@@ -1,56 +1,60 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/26_-d01p_xzec.js"
-3:I[51461,["$2"],"default"]
-4:I[1721,["$2"],"default"]
-5:I[39756,["$2"],"default"]
-6:I[37457,["$2"],"default"]
-7:I[22016,["$2"],""]
-8:I[42331,["$2"],"default"]
-12:"ViewportBoundary"
-13:I[97367,["$2"],"$12"]
-14:"MetadataBoundary"
-15:I[97367,["$2"],"$14"]
-16:"$Sreact.suspense"
-:HL["/_next/static/chunks/2xgdet50_e9-1.css","style"]
-:HL["/_next/static/chunks/324egpvfmnhuv.css","style"]
-a:X
-d:X
-d:C
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"grid min-h-[100vh] place-content-center justify-items-center gap-[22px] bg-deep px-5 py-10 text-center text-white","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"display","children":["הדף הזה ",["$","em",null,{"className":"text-accent-light not-italic","children":"הלך לאיבוד."}]]}],["$","p",null,{"className":"lead text-on-deep-2","children":"אולי הקישור ישן, ואולי הקלדה קטנה. הנה הדרך חזרה."}],["$","div",null,{"className":"flex flex-wrap justify-center gap-3","children":[["$","$L7",null,{"className":"btn btn-lime","href":"/","children":"לדף הבית"}],["$","$L7",null,{"className":"btn btn-ghost text-white hover:bg-white [&:hover>span]:text-deep","href":"/#work","children":"$Lf"}]]}]]}],null,"$L10"]}],"p":"$@11","v":null,"s":"$a"}}]]
-b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2xgdet50_e9-1.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/324egpvfmnhuv.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/26_-d01p_xzec.js","async":true}]],["$","html",null,{"lang":"he","dir":"rtl","className":"epg8_q_variable Cd-IYa_variable N7OoOG_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{d.classList.add('js');if(localStorage.getItem('liz-mode')==='night')d.dataset.mode='night';var s=JSON.parse(localStorage.getItem('liz-a11y')||'{}');if(s.size)d.dataset.size=s.size;if(s.contrast)d.classList.add('a11y-contrast');if(s.motion)d.classList.add('a11y-nomotion');if(s.links)d.classList.add('a11y-links');if(s.spacing)d.classList.add('a11y-spacing')}catch(e){d.classList.add('js')}})();"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Person\",\"@id\":\"https://lizhajage.co.il/#liz\",\"name\":\"Liz Hajage\",\"alternateName\":\"ליז חג׳ג׳\",\"jobTitle\":\"Full-Stack Developer, AI & Automation\",\"url\":\"https://lizhajage.co.il\",\"email\":\"mailto:lizhajage@gmail.com\",\"telephone\":\"+972546887442\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"IL\"},\"sameAs\":[\"https://www.linkedin.com/in/liz-hajage/\",\"https://github.com/lizamir\"],\"knowsAbout\":[\"React\",\"Next.js\",\"TypeScript\",\"Supabase\",\"n8n\",\"AI agents\",\"Workato\",\"MuleSoft\",\"Web accessibility\"],\"alumniOf\":{\"@type\":\"EducationalOrganization\",\"name\":\"B.Sc. Electrical and Electronics Engineering\"}},{\"@type\":\"WebSite\",\"@id\":\"https://lizhajage.co.il/#site\",\"url\":\"https://lizhajage.co.il\",\"name\":\"Liz Code & Color\",\"inLanguage\":\"he\",\"publisher\":{\"@id\":\"https://lizhajage.co.il/#liz\"}}]}"}}]]}],["$","body",null,{"children":[["$","nav",null,{"aria-label":"דילוג לתוכן","children":["$","a",null,{"className":"skip-link","href":"#main","children":"דילוג לתוכן הראשי"}]}],["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"id":"main","className":"grid min-h-[100vh] place-content-center justify-items-center gap-[22px] bg-deep px-5 py-10 text-center text-white","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"display","children":["הדף הזה ",["$","em",null,{"className":"text-accent-light not-italic","children":"הלך לאיבוד."}]]}],["$","p",null,{"className":"lead text-on-deep-2","children":"אולי הקישור ישן, ואולי הקלדה קטנה. הנה הדרך חזרה."}],["$","div",null,{"className":"flex flex-wrap justify-center gap-3","children":[["$","$L7",null,{"className":"btn btn-lime","href":"/","children":"לדף הבית"}],["$","$L7",null,{"className":"btn btn-ghost text-white hover:bg-white [&:hover>span]:text-deep","href":"/#work","children":["$","span",null,{"children":"לעבודות"}]}]]}]]}],[]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fbf7f5","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#2c1520","media":"(prefers-color-scheme: dark)"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Liz Code & Color | אתרים, דפי נחיתה ואוטומציות לעסקים"}],["$","meta","1",{"name":"description","content":"ליז חג׳ג׳ בונה אתרים ודפי נחיתה שנראים כמו העסק שלכם, ומחברת אותם לוואטסאפ, ליומן ולעוזר דיגיטלי שעונה ללקוחות. ליווי אישי, מובייל ונגישות מההתחלה."}],["$","link","2",{"rel":"author","href":"https://lizhajage.co.il"}],["$","meta","3",{"name":"author","content":"ליז חג׳ג׳"}],"$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}],null]}],"$L2c"]}],"p":"$@2d","v":null,"s":"$a"}},"a":"$@2e","u":"$@2f","b":"Iii76Lm16EyhkbCq5nYNK"}
-30:I[97367,["$2"],"OutletBoundary"]
-32:I[27201,["$2"],"IconMark"]
-f:["$","span",null,{"children":"לעבודות"}]
-10:["$","$L30",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
-17:["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}]
-18:["$","meta","5",{"name":"keywords","content":"בניית אתרים לעסקים,דף נחיתה,אתר תדמית,אוטומציות לעסקים,בוט וואטסאפ,קביעת תורים,מפתחת Full Stack"}]
-19:["$","meta","6",{"name":"robots","content":"index, follow"}]
-1a:["$","link","7",{"rel":"canonical","href":"https://lizhajage.co.il/"}]
-1b:["$","meta","8",{"property":"og:title","content":"Liz Code & Color | אתרים, דפי נחיתה ואוטומציות לעסקים"}]
-1c:["$","meta","9",{"property":"og:description","content":"ליז חג׳ג׳ בונה אתרים ודפי נחיתה שנראים כמו העסק שלכם, ומחברת אותם לוואטסאפ, ליומן ולעוזר דיגיטלי שעונה ללקוחות. ליווי אישי, מובייל ונגישות מההתחלה."}]
-1d:["$","meta","10",{"property":"og:url","content":"https://lizhajage.co.il/"}]
-1e:["$","meta","11",{"property":"og:site_name","content":"Liz Code & Color"}]
-1f:["$","meta","12",{"property":"og:locale","content":"he_IL"}]
-20:["$","meta","13",{"property":"og:image","content":"https://lizhajage.co.il/og-card.png"}]
-21:["$","meta","14",{"property":"og:image:width","content":"1200"}]
-22:["$","meta","15",{"property":"og:image:height","content":"630"}]
-23:["$","meta","16",{"property":"og:image:alt","content":"כרטיס הביקור של ליז חג׳ג׳: מפתחת Full-Stack, יישום AI ואוטומציות"}]
-24:["$","meta","17",{"property":"og:type","content":"website"}]
-25:["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}]
-26:["$","meta","19",{"name":"twitter:title","content":"Liz Code & Color | אתרים, דפי נחיתה ואוטומציות לעסקים"}]
-27:["$","meta","20",{"name":"twitter:description","content":"ליז חג׳ג׳ בונה אתרים ודפי נחיתה שנראים כמו העסק שלכם, ומחברת אותם לוואטסאפ, ליומן ולעוזר דיגיטלי שעונה ללקוחות. ליווי אישי, מובייל ונגישות מההתחלה."}]
-28:["$","meta","21",{"name":"twitter:image","content":"https://lizhajage.co.il/og-card.png"}]
-29:["$","link","22",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}]
-2a:["$","link","23",{"rel":"icon","href":"/icon.svg?icon.161j2-zewowze.svg","sizes":"any","type":"image/svg+xml"}]
-2b:["$","$L32","24",{}]
-2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
-a:300
-31:null
-2f:true
-a:C
-2e:0
-c:"$undefined"
-9:"$undefined"
-2d:"$undefined"
-11:"$undefined"
+2:"/_next/static/chunks/3qfy96eoyh-ek.js"
+3:"/_next/static/chunks/17htbh200ng6t.js"
+4:I[51461,["$2","$3"],"default"]
+5:I[1721,["$2","$3"],"default"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:I[22016,["$2","$3"],""]
+9:I[74383,["$2","$3"],"default"]
+a:I[42331,["$2","$3"],"default"]
+14:"ViewportBoundary"
+15:I[97367,["$2","$3"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"$Sreact.suspense"
+:HL["/_next/static/chunks/0hnqzo8x-coav.css","style"]
+:HL["/_next/static/chunks/2-tb20bpf013i.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"grid min-h-[100vh] place-content-center justify-items-center gap-[22px] bg-deep px-5 py-10 text-center text-white","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"display","children":["הדף הזה ",["$","em",null,{"className":"text-accent-light not-italic","children":"הלך לאיבוד."}]]}],["$","p",null,{"className":"lead text-on-deep-2","children":"אולי הקישור ישן, ואולי הקלדה קטנה. הנה הדרך חזרה."}],["$","div",null,{"className":"flex flex-wrap justify-center gap-3","children":[["$","$L8",null,{"className":"btn btn-lime","href":"/","children":"לדף הבית"}],"$L11"]}]]}],null,"$L12"]}],"p":"$@13","v":null,"s":"$c"}}]]
+d:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0hnqzo8x-coav.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2-tb20bpf013i.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/17htbh200ng6t.js","async":true}]],["$","html",null,{"lang":"he","dir":"rtl","data-mode":"night","className":"SM-_Ta_variable ZgHWIW_variable N7OoOG_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement;try{d.classList.add('js');if(localStorage.getItem('liz-mode')==='day')delete d.dataset.mode;var s=JSON.parse(localStorage.getItem('liz-a11y')||'{}');if(s.size)d.dataset.size=s.size;if(s.contrast)d.classList.add('a11y-contrast');if(s.motion)d.classList.add('a11y-nomotion');if(s.links)d.classList.add('a11y-links');if(s.spacing)d.classList.add('a11y-spacing')}catch(e){d.classList.add('js')}})();"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Person\",\"@id\":\"https://lizhajage.co.il/#liz\",\"name\":\"Liz Hajage\",\"alternateName\":\"ליז חג׳ג׳\",\"jobTitle\":\"Full-Stack Developer, AI & Automation\",\"url\":\"https://lizhajage.co.il\",\"email\":\"mailto:lizhajage@gmail.com\",\"telephone\":\"+972546887442\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"IL\"},\"sameAs\":[\"https://www.linkedin.com/in/liz-hajage/\",\"https://github.com/lizamir\"],\"knowsAbout\":[\"React\",\"Next.js\",\"TypeScript\",\"Supabase\",\"n8n\",\"AI agents\",\"Workato\",\"MuleSoft\",\"Web accessibility\"],\"alumniOf\":{\"@type\":\"EducationalOrganization\",\"name\":\"B.Sc. Electrical and Electronics Engineering\"}},{\"@type\":\"WebSite\",\"@id\":\"https://lizhajage.co.il/#site\",\"url\":\"https://lizhajage.co.il\",\"name\":\"Liz Code & Color\",\"inLanguage\":\"he\",\"publisher\":{\"@id\":\"https://lizhajage.co.il/#liz\"}}]}"}}]]}],["$","body",null,{"children":[["$","nav",null,{"aria-label":"דילוג לתוכן","children":["$","a",null,{"className":"skip-link","href":"#main","children":"דילוג לתוכן הראשי"}]}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"id":"main","className":"grid min-h-[100vh] place-content-center justify-items-center gap-[22px] bg-deep px-5 py-10 text-center text-white","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"display","children":["הדף הזה ",["$","em",null,{"className":"text-accent-light not-italic","children":"הלך לאיבוד."}]]}],["$","p",null,{"className":"lead text-on-deep-2","children":"אולי הקישור ישן, ואולי הקלדה קטנה. הנה הדרך חזרה."}],["$","div",null,{"className":"flex flex-wrap justify-center gap-3","children":[["$","$L8",null,{"className":"btn btn-lime","href":"/","children":"לדף הבית"}],["$","$L8",null,{"className":"btn btn-ghost text-white hover:bg-white [&:hover>span]:text-deep","href":"/#work","children":["$","span",null,{"children":"לעבודות"}]}]]}]]}],[]]}],["$","$L9",null,{}],["$","$La",null,{}]]}]]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fbf9f4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#121731","media":"(prefers-color-scheme: dark)"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Liz Code & Color | אתרים, דפי נחיתה ואוטומציות לעסקים"}],["$","meta","1",{"name":"description","content":"ליז חג׳ג׳ בונה אתרים ודפי נחיתה שנראים כמו העסק שלכם, ומחברת אותם לוואטסאפ, ליומן ולעוזר דיגיטלי שעונה ללקוחות. ליווי אישי, מובייל ונגישות מההתחלה."}],"$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],"$L30"]}],"p":"$@31","v":null,"s":"$c"}},"a":"$@32","u":"$@33","b":"Juvaz8sttwGU0ZZnN9NKm"}
+34:I[97367,["$2","$3"],"OutletBoundary"]
+36:I[27201,["$2","$3"],"IconMark"]
+11:["$","$L8",null,{"className":"btn btn-ghost text-white hover:bg-white [&:hover>span]:text-deep","href":"/#work","children":["$","span",null,{"children":"לעבודות"}]}]
+12:["$","$L34",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
+19:["$","link","2",{"rel":"author","href":"https://lizhajage.co.il"}]
+1a:["$","meta","3",{"name":"author","content":"ליז חג׳ג׳"}]
+1b:["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}]
+1c:["$","meta","5",{"name":"keywords","content":"בניית אתרים לעסקים,דף נחיתה,אתר תדמית,אוטומציות לעסקים,בוט וואטסאפ,קביעת תורים,מפתחת Full Stack"}]
+1d:["$","meta","6",{"name":"robots","content":"index, follow"}]
+1e:["$","link","7",{"rel":"canonical","href":"https://lizhajage.co.il/"}]
+1f:["$","meta","8",{"property":"og:title","content":"Liz Code & Color | אתרים, דפי נחיתה ואוטומציות לעסקים"}]
+20:["$","meta","9",{"property":"og:description","content":"ליז חג׳ג׳ בונה אתרים ודפי נחיתה שנראים כמו העסק שלכם, ומחברת אותם לוואטסאפ, ליומן ולעוזר דיגיטלי שעונה ללקוחות. ליווי אישי, מובייל ונגישות מההתחלה."}]
+21:["$","meta","10",{"property":"og:url","content":"https://lizhajage.co.il/"}]
+22:["$","meta","11",{"property":"og:site_name","content":"Liz Code & Color"}]
+23:["$","meta","12",{"property":"og:locale","content":"he_IL"}]
+24:["$","meta","13",{"property":"og:image","content":"https://lizhajage.co.il/og-card.png"}]
+25:["$","meta","14",{"property":"og:image:width","content":"1200"}]
+26:["$","meta","15",{"property":"og:image:height","content":"630"}]
+27:["$","meta","16",{"property":"og:image:alt","content":"כרטיס הביקור של ליז חג׳ג׳: מפתחת Full-Stack, יישום AI ואוטומציות"}]
+28:["$","meta","17",{"property":"og:type","content":"website"}]
+29:["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","19",{"name":"twitter:title","content":"Liz Code & Color | אתרים, דפי נחיתה ואוטומציות לעסקים"}]
+2b:["$","meta","20",{"name":"twitter:description","content":"ליז חג׳ג׳ בונה אתרים ודפי נחיתה שנראים כמו העסק שלכם, ומחברת אותם לוואטסאפ, ליומן ולעוזר דיגיטלי שעונה ללקוחות. ליווי אישי, מובייל ונגישות מההתחלה."}]
+2c:["$","meta","21",{"name":"twitter:image","content":"https://lizhajage.co.il/og-card.png"}]
+2d:["$","link","22",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}]
+2e:["$","link","23",{"rel":"icon","href":"/icon.svg?icon.3rb7pw77x1qf7.svg","sizes":"any","type":"image/svg+xml"}]
+2f:["$","$L36","24",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+35:null
+33:true
+c:C
+32:0
+e:"$undefined"
+b:"$undefined"
+31:"$undefined"
+13:"$undefined"
