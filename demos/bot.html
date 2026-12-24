@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>סוכן שירות לקוחות בטלגרם | Liz Code &amp; Color</title>
-<meta name="description" content="בוט טלגרם לקליניקת קוסמטיקה שנבנה ב‑n8n: עונה מתוך מאגר המידע של העסק, בודק זמינות ביומן גוגל, קובע תורים ומעביר פניות במייל. עיצוב ופיתוח: ליז חג׳ג׳.">
+<meta name="robots" content="noindex,follow"><meta name="description" content="בוט טלגרם לקליניקת קוסמטיקה שנבנה ב‑n8n: עונה מתוך מאגר המידע של העסק, בודק זמינות ביומן גוגל, קובע תורים ומעביר פניות במייל. עיצוב ופיתוח: ליז חג׳ג׳.">
 <meta name="theme-color" content="#251c3a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Assistant:wght@400;600;700&display=swap">
@@ -28,10 +28,11 @@ h1,h2,h3{font-family:Rubik,sans-serif;line-height:1.06;letter-spacing:-.02em}
 .btn-tg:hover{background:#085a85}
 .btn-ghost{border-color:var(--ink);color:var(--ink)}
 .btn-ghost:hover{background:var(--ink);color:#fff}
-.qr{background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px;display:grid;gap:12px;justify-items:center;box-shadow:0 30px 60px -36px rgba(31,26,46,.5);justify-self:center;width:min(320px,100%)}
-.qr img{width:100%;max-width:240px;height:auto;display:block}
-.qr p{font:700 15px Rubik;color:var(--muted);text-align:center}
-.qr b{font:800 18px Rubik;direction:ltr}
+.talk{margin:0;background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px;display:grid;gap:10px;box-shadow:0 30px 60px -36px rgba(31,26,46,.5)}
+.talk p{margin:0;padding:10px 16px;border-radius:18px;font-size:17px;max-width:88%}
+.talk .q{justify-self:start;background:var(--soft)}
+.talk .a{justify-self:end;background:var(--ink);color:#fff}
+.talk figcaption{font:700 14px Rubik;color:var(--muted);text-align:center;margin-top:6px}
 section{padding:clamp(48px,7vw,96px) 0}
 section h2{font-size:clamp(32px,4.2vw,56px);font-weight:900;margin:10px 0 28px}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -55,9 +56,8 @@ section h2{font-size:clamp(32px,4.2vw,56px);font-weight:900;margin:10px 0 28px}
 .rules{display:grid;grid-template-columns:1fr 1fr;gap:14px;list-style:none;padding:0}
 .rules li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px;display:flex;gap:12px;font-size:17px}
 .rules li::before{content:"✓";color:var(--accent-ink);font-weight:900}
-.try{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
-.try button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;font:700 15px Rubik;cursor:pointer}
-.try button:hover{background:var(--ink);color:#fff}
+.try{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;padding:0;list-style:none}
+.try li{padding:10px 18px;border-radius:14px;background:var(--soft);font:700 15px Rubik}
 .note{font-size:15px;color:var(--muted);max-width:44rem}
 .status{font-weight:700;color:var(--accent-ink);min-height:1.4em}
 footer{padding:28px 0 90px;font-size:14px;color:var(--muted)}
@@ -74,7 +74,7 @@ footer a{color:var(--accent-ink)}
     <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1f1a2e"/><path d="M13 9v22h12" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="26.4" width="6.4" height="9.2" rx="1.6" fill="#7f5bd6"/></svg>
     <b>Liz</b>
   </a>
-  <a href="/#automation">← לכל האוטומציות</a>
+  <a href="/#work">← לכל העבודות</a>
 </header>
 
 <main id="main" class="wrap">
@@ -82,20 +82,18 @@ footer a{color:var(--accent-ink)}
     <div class="rv">
       <p class="eyebrow">AI AGENT · TELEGRAM · n8n</p>
       <h1>סוכן שירות לקוחות<br>שעובד <em>24/7</em> בטלגרם.</h1>
-      <p class="lead">בניתי ב‑n8n בוט לקליניקת קוסמטיקה: הוא עונה מתוך המידע של העסק, בודק מה פנוי ביומן, קובע תור אחרי אישור, ומעביר אליי פניות שצריכות יחס אישי. מוזמנים לדבר איתו.</p>
+      <p class="lead">בניתי ב‑n8n בוט לקליניקת קוסמטיקה: הוא עונה מתוך המידע של העסק, בודק מה פנוי ביומן, קובע תור אחרי אישור, ומעביר אליי פניות שצריכות יחס אישי.</p>
       <div class="cta">
-        <a class="btn btn-tg" href="https://t.me/liz_cosmetic_bot" target="_blank" rel="noreferrer">
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1.1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg>
-          פתיחת הבוט בטלגרם
-        </a>
         <a class="btn btn-ghost" href="#how">איך הוא בנוי ↓</a>
       </div>
     </div>
-    <div class="qr rv">
-      <img src="../assets/bot-qr.svg" width="240" height="240" alt="קוד QR שפותח את הבוט @liz_cosmetic_bot בטלגרם">
-      <b>@liz_cosmetic_bot</b>
-      <p>סרקו בטלפון ותתחילו לשוחח</p>
-    </div>
+    <figure class="talk rv">
+      <p class="q">יש תור פנוי ביום שלישי בבוקר?</p>
+      <p class="a">בשמחה. לאיזה טיפול לקבוע?</p>
+      <p class="q">עיצוב גבות</p>
+      <p class="a">בודק ביומן מה פנוי, ואציג לך שעות לבחירה. התור נקבע רק אחרי שתאשרי.</p>
+      <figcaption>דוגמה לשיחה</figcaption>
+    </figure>
   </div>
 
   <section aria-labelledby="can-h">
@@ -138,28 +136,19 @@ footer a{color:var(--accent-ink)}
   </section>
 
   <section aria-labelledby="try-h">
-    <p class="eyebrow">TRY IT</p>
-    <h2 id="try-h">רעיונות לשאלות</h2>
-    <p class="note">לחצו כדי להעתיק, ואז הדביקו בצ׳אט עם הבוט.</p>
-    <div class="try">
-      <button type="button">מה שעות הפתיחה?</button>
-      <button type="button">כמה עולה עיצוב גבות?</button>
-      <button type="button">יש תור פנוי ביום שלישי בבוקר?</button>
-      <button type="button">אני רוצה לדבר עם ליז</button>
-    </div>
-    <p class="status" id="status" role="status"></p>
-    <p class="note">זה בוט הדגמה שרץ על מודל AI אמיתי. תור שנקבע נכנס ליומן עם הסימון "נקבע ע״י הבוט, לאמת מול הלקוחה". אל תשלחו מידע רפואי או פרטים רגישים.</p>
-    <div class="cta"><a class="btn btn-tg" href="https://t.me/liz_cosmetic_bot" target="_blank" rel="noreferrer">לשיחה עם הבוט</a><a class="btn btn-ghost" href="https://wa.me/972546887442?text=%D7%94%D7%99%D7%99%20%D7%9C%D7%99%D7%96%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%91%D7%95%D7%98%20%D7%91%D7%98%D7%9C%D7%92%D7%A8%D7%9D%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%91%D7%95%D7%98%20%D7%9B%D7%96%D7%94%20%D7%9C%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noreferrer">רוצים בוט כזה לעסק? לוואטסאפ</a></div>
+    <p class="eyebrow">EXAMPLES</p>
+    <h2 id="try-h">מה שואלים אותו</h2>
+    <ul class="try">
+      <li>מה שעות הפתיחה?</li>
+      <li>כמה עולה עיצוב גבות?</li>
+      <li>יש תור פנוי ביום שלישי בבוקר?</li>
+      <li>אני רוצה לדבר עם ליז</li>
+    </ul>
+    <p class="note">הבוט רץ על מודל AI אמיתי. תור שנקבע נכנס ליומן עם הסימון "נקבע ע״י הבוט, לאמת מול הלקוחה".</p>
+    <div class="cta"><a class="btn btn-ghost" href="https://wa.me/972546887442?text=%D7%94%D7%99%D7%99%20%D7%9C%D7%99%D7%96%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%91%D7%95%D7%98%20%D7%91%D7%98%D7%9C%D7%92%D7%A8%D7%9D%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%91%D7%95%D7%98%20%D7%9B%D7%96%D7%94%20%D7%9C%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noreferrer">רוצים בוט כזה לעסק? לוואטסאפ</a></div>
   </section>
 </main>
 <footer class="wrap">עיצוב ופיתוח: <a href="/">Liz Code &amp; Color</a> · הבוט נבנה ב‑n8n</footer>
 <script src="brand/base.js" defer></script>
-<script>
-document.querySelectorAll(".try button").forEach(b=>b.addEventListener("click",async()=>{
-  const s=document.getElementById("status");
-  try{await navigator.clipboard.writeText(b.textContent);s.textContent="הועתק: "+b.textContent}catch{s.textContent="אפשר לסמן ולהעתיק ידנית"}
-  setTimeout(()=>s.textContent="",2400);
-}));
-</script>
 </body>
 </html>

@@ -44,7 +44,7 @@ h1,h2,h3{font-weight:900;line-height:1.02}
 
 .p-planner{padding:clamp(56px,8vw,112px) 0}
 .p-head{display:grid;gap:12px;margin-bottom:clamp(28px,4vw,48px);max-width:640px}
-.p-num{font-weight:800;letter-spacing:.16em;font-size:14px;color:var(--red)}
+.p-num{font-weight:800;letter-spacing:.16em;font-size:14px;color:#b83a25}
 .p-head h2,.p-contact h2{font-size:clamp(38px,5.4vw,84px);color:var(--blue)}
 .p-head p:last-child{font-size:19px}
 .p-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(20px,4vw,56px);align-items:start}

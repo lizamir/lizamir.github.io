@@ -32,7 +32,7 @@
         return `<div class="reel-slide" aria-hidden="true">
           <img src="" data-src="${imageUrl(w.image, 1600)}" alt="" decoding="async">
           <div class="reel-copy">
-            <p class="reel-num">${String(i + 1).padStart(2, "0")} — ${String(items.length).padStart(2, "0")}</p>
+            <p class="reel-num">${String(i + 1).padStart(2, "0")} / ${String(items.length).padStart(2, "0")}</p>
             <p class="reel-word" aria-hidden="true">${letters}</p>
             <div class="reel-he"><strong>${w.name}</strong><span>${w.inspiration}</span></div>
           </div>

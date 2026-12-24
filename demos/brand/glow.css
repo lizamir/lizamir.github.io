@@ -1,5 +1,5 @@
 /* GLOW: bright, natural, calm. Straight edges, generous space, one light weight of Heebo. */
-:root{--paper:#F5F0E9;--ink:#3A4039;--accent:#B68673;--accent-ink:#8C5E4B;--line:#3a40391f;--focus:#8C5E4B}
+:root{--paper:#F5F0E9;--ink:#3A4039;--accent:#B68673;--accent-ink:#7F5342;--line:#3a40391f;--focus:#8C5E4B}
 body{font-weight:300}
 h1,h2,h3{font-weight:300;line-height:1.06;letter-spacing:0}
 .gh{position:sticky;top:0;z-index:50;background:#F5F0E9f2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}

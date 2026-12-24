@@ -68,7 +68,7 @@ h1,h2,h3{font-weight:900;line-height:1}
 .k-contact{background:var(--red);color:var(--cream);padding:clamp(56px,8vw,104px) 0}
 .k-contact-in{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,4vw,64px);align-items:end}
 .k-contact p{font-size:20px;margin-bottom:20px;max-width:30ch;font-weight:600}
-.k-contact .k-fine{font-size:14px;margin:18px 0 0}
+.k-contact .k-fine{font-size:14px;margin:18px 0 0;opacity:1}
 .k-contact .k-btn:focus-visible{outline-color:#fff}
 @media(max-width:820px){.k-contact-in{grid-template-columns:1fr}}
 .credit{background:var(--ink);color:var(--cream)}

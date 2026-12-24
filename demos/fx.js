@@ -259,10 +259,10 @@
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     let ok = true;
-    $$("input,select", form).forEach((i) => { const bad = !i.value.trim(); i.setAttribute("aria-invalid", String(bad)); if (bad) ok = false; });
+    $$("input,select", form).forEach((i) => { const bad = !i.value.trim() || (i.type === "tel" && i.value.replace(/\D/g, "").length < 9); i.setAttribute("aria-invalid", String(bad)); if (bad) ok = false; });
     const msg = $(".vs-ok", form);
-    if (!ok) { msg.style.color = "#c0261f"; msg.textContent = "נא למלא את כל השדות."; return; }
-    msg.style.color = ""; msg.textContent = `תודה ${form.elements.name.value}! קיבלנו את הפרטים ונחזור אליכם בהקדם.`;
+    if (!ok) { msg.style.color = "#c0261f"; msg.textContent = "נא למלא את כל השדות, וטלפון עם 9 ספרות לפחות."; form.querySelector("[aria-invalid=true]").focus(); return; }
+    msg.style.color = ""; msg.textContent = `תודה ${form.elements.name.value}! זו הדגמה, הפרטים לא נשלחו ולא נשמרו.`;
     form.reset();
   });
 })();
