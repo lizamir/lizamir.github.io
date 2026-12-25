@@ -5,6 +5,12 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
+  const stop = $("[data-stop]");
+  stop?.addEventListener("click", () => {
+    const still = document.documentElement.classList.toggle("still");
+    stop.textContent = still ? "הפעלת התנועה" : "עצירת התנועה";
+  });
+
   /* pill buttons: the ink fill grows from where the pointer enters */
   $$("[data-fill]").forEach((el) => {
     const set = (e) => {
@@ -55,6 +61,7 @@
     if (!fine) {
       let t = 0;
       setInterval(() => {
+        if (document.documentElement.classList.contains("still")) return;
         t += 0.35;
         letters.forEach((s, i) => { s.style.fontVariationSettings = `"wght" ${Math.round(560 + 340 * Math.sin(t + i * 0.9))}`; });
       }, 90);
@@ -105,6 +112,7 @@
     words[0].classList.add("on");
     if (!reduce) {
       setInterval(() => {
+        if (document.documentElement.classList.contains("still")) return;
         const cur = words[i];
         cur.classList.remove("on"); cur.classList.add("off");
         i = (i + 1) % words.length;

@@ -51,6 +51,14 @@ a{color:inherit}
 .ticker-track{display:flex;width:max-content;animation:tick 34s linear infinite;font:800 clamp(22px,3vw,40px)/1 "HeeboV";white-space:nowrap}
 .ticker-track span{padding-inline-end:1.2em}
 
+/* one button stops everything that moves by itself */
+.ticker{position:relative}
+.ticker-stop{position:absolute;inset-inline-start:12px;top:50%;translate:0 -50%;min-height:44px;padding:0 18px;border:2px solid var(--paper);border-radius:99px;background:var(--ink);color:var(--paper);font:700 16px/1 "HeeboV";cursor:pointer}
+.ticker-stop:hover{background:var(--paper);color:var(--ink)}
+.ticker-stop:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.still *,.still *::before,.still *::after{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.ticker-stop{display:none}}
+
 /* NOISE → IDEA (scroll-scrubbed) */
 .noise{height:240vh;position:relative}
 .noise-stick{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden;background:var(--paper)}
