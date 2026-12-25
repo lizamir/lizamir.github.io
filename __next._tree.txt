@@ -9,4 +9,4 @@
 :HL["/_next/static/media/Ribua_ExtraBold-s.p.1k0f14ni03_cr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/fc4cab53cf642c92.p.10kjp6e9th26d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"3EhC0r1G-hKOLOqINLoZg","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"rXOgq_Fl3vAc-gQxR0XIn","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
