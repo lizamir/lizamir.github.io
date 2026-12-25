@@ -15,19 +15,24 @@
 
   // ── Hero backgrounds (one image per workout, crossfaded)
   const bg = document.querySelector(".hero-bg");
+  // no bigger than the screen can show: the photo covers the whole screen, so on a tall phone its height decides
+  const bgWidth = Math.min(1920, Math.ceil((Math.max(innerWidth, innerHeight * 1.25) * Math.min(devicePixelRatio || 1, 1.5)) / 320) * 320);
   const bgImgs = W.map((w, i) => {
     const img = document.createElement("img");
     img.alt = "";
     img.decoding = "async";
     // first image loads right away, the rest just after, so the first paint is fast
-    img.dataset.src = S.unsplash(w.image, 1920);
+    img.dataset.src = S.unsplash(w.image, bgWidth);
     if (i === 0) img.src = img.dataset.src;
     bg.appendChild(img);
     return img;
   });
+  let shown = 0;
   /** Loads a background once (getAttribute, because img.src returns the page URL when unset). */
   const ensureSrc = (img) => img.getAttribute("src") || (img.src = img.dataset.src);
-  window.addEventListener("load", () => setTimeout(() => bgImgs.forEach(ensureSrc), 300));
+  // only the two neighbours are fetched ahead, so a turn of the ring never shows an empty background
+  const warm = (i) => [i + 1, i - 1].forEach((k) => ensureSrc(bgImgs[(k + W.length) % W.length]));
+  window.addEventListener("load", () => setTimeout(() => warm(0), 300));
 
   /** Re-triggers a CSS swap animation on an element. */
   function swap(el) {
@@ -45,8 +50,13 @@
     bgImgs.forEach((img, k) => {
       if (k === i) {
         ensureSrc(img);
-        img.setAttribute("data-active", "");
-      } else img.removeAttribute("data-active");
+        // the previous photo stays until this one is ready; a newer choice in the meantime wins
+        shown = i;
+        const swapIn = () => shown === i && bgImgs.forEach((x) => x.toggleAttribute("data-active", x === img));
+        if (first) swapIn();
+        else img.decode().then(swapIn, swapIn);
+        if (!first) warm(k);
+      }
     });
     $("ring-index").textContent = String(i + 1).padStart(2, "0");
     $("ring-title").textContent = w.name;
@@ -54,7 +64,7 @@
     if (!first) swap(document.querySelector(".ring-center"));
 
     // details
-    $("workout-img").src = S.unsplash(w.image, 900);
+    $("workout-img").src = S.unsplash(w.image, Math.min(900, bgWidth));
     $("workout-img").alt = w.alt;
     $("workout-en").textContent = w.en;
     $("workout-title").textContent = w.name;

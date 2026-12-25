@@ -8,14 +8,17 @@
     a.target = "_blank";
     a.rel = "noreferrer";
   });
+  // inside the portfolio page the way back is already around the frame
+  if (self === top) {
   const nav = document.createElement("nav");
   nav.setAttribute("aria-label", "חזרה לפורטפוליו");
   const pill = document.createElement("a");
   pill.className = "back-pill";
-  pill.href = "/#brand-worlds";
+  pill.href = "/#work";
   pill.textContent = "← לפורטפוליו של ליז";
   nav.appendChild(pill);
   document.body.appendChild(nav);
+  }
   const els = [...document.querySelectorAll(".rv")];
   if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
     els.forEach((e) => e.setAttribute("data-in", ""));

@@ -38,7 +38,7 @@
     <a class="skip" href="#main">דלג לתוכן</a>
 
     <header class="site-header" id="top">
-      <a class="logo" href="#top" aria-label="מעגל, לראש העמוד">
+      <a class="logo" href="#top" aria-label="מעגל studio, לראש העמוד">
         <span class="logo-mark" aria-hidden="true"></span>
         <span class="logo-text">מעגל</span>
         <span class="logo-sub">studio</span>
@@ -273,19 +273,22 @@
         <p>אתר לדוגמה: הסטודיו, השיעורים ומערכת השעות בדויים.</p>
         <p>
           צילומים: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> · עיצוב ופיתוח:
-          <a href="/">Liz Code &amp; Color</a>
+          <a href="/" target="_top">Liz Code &amp; Color</a>
         </p>
       </div>
     </footer>
 
     <!-- Back to the portfolio (only in the portfolio copy) -->
-    <nav aria-label="חזרה לפורטפוליו">
-      <a class="back-pill" href="/work/maagal-studio/">לפורטפוליו של ליז</a>
+    <nav aria-label="חזרה לפורטפוליו" id="back-nav">
+      <a class="back-pill" href="/work/maagal-studio/" target="_top">לפורטפוליו של ליז</a>
     </nav>
+    <script>if (self !== top) document.getElementById("back-nav").remove();</script>
     <style>
       .back-pill{position:fixed;inset-inline-start:14px;bottom:14px;z-index:90;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:16px;background:rgba(43,33,27,.88);color:#fff;font-size:14px;font-weight:400;text-decoration:none;backdrop-filter:blur(8px)}
       .back-pill:hover{background:#2b211b}
       .back-pill:focus-visible{outline-color:#fff}
+      /* beside the ring there is no free corner on a phone, so it waits at the end of the page */
+      @media (max-width:900px),(max-height:480px){.back-pill{position:static;margin:16px}}
       @media print{.back-pill{display:none}}
     </style>
     <!-- Shared WhatsApp glyph -->

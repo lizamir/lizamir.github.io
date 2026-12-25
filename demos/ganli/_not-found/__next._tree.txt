@@ -1,4 +1,4 @@
-:HL["/demos/ganli/_next/static/chunks/3mndo8ktumd_s.css","style"]
+:HL["/demos/ganli/_next/static/chunks/0b_h-5potgcgi.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"2ctWCcg88Gs2hPMwSoXqi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"LcQa1j_B61-yp6SPyXCWV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -25,12 +25,15 @@
     let visible = false;
     let userPaused = motionOff();
 
+    // no bigger than the screen can show
+    const photoWidth = Math.min(1920, Math.ceil((Math.max(innerWidth, innerHeight * 1.25) * Math.min(devicePixelRatio || 1, 1.5)) / 320) * 320);
+
     // Slides: photo + number + big English word (letter by letter) + Hebrew name and line
     slidesBox.innerHTML = items
       .map((w, i) => {
         const letters = [...w.en].map((ch, k) => `<span style="--i:${k}">${ch === " " ? "&nbsp;" : ch}</span>`).join("");
         return `<div class="reel-slide" aria-hidden="true">
-          <img src="" data-src="${imageUrl(w.image, 1600)}" alt="" decoding="async">
+          <img src="" data-src="${imageUrl(w.image, photoWidth)}" alt="" decoding="async">
           <div class="reel-copy">
             <p class="reel-num">${String(i + 1).padStart(2, "0")} / ${String(items.length).padStart(2, "0")}</p>
             <p class="reel-word" aria-hidden="true">${letters}</p>

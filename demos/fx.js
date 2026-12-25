@@ -213,9 +213,9 @@
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  if (!$(".fx-back")) {
+  if (self === top && !$(".fx-back")) {
     const a = document.createElement("a");
-    a.className = "fx-back"; a.href = "/#brand-worlds"; a.textContent = "← חזרה לפורטפוליו של ליז";
+    a.className = "fx-back"; a.href = "/#work"; a.textContent = "← חזרה לפורטפוליו של ליז";
     const nav = document.createElement("nav");
     nav.setAttribute("aria-label", "חזרה לפורטפוליו");
     nav.appendChild(a);
